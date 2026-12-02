@@ -20,7 +20,7 @@ export default function Footer() {
               </span>
             </a>
             <p className="footer-about">
-              A CAC-registered Nigerian software firm, founded by Believe Robert Osiaru,
+              A CAC-registered Nigerian software firm, founded by Believe Osiaru Robert,
               building custom software, websites and intranet platforms for organisations.
             </p>
             <span className="footer-badge">
@@ -64,7 +64,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <p>
-            &copy; {year} Osiaru Tech. Founded by Believe Robert Osiaru. All rights reserved.
+            &copy; {year} Osiaru Tech. Founded by Believe Osiaru Robert. All rights reserved.
             Registered as a business name under the Companies and Allied Matters Act 2020 —
             Registration No. 9874730.
           </p>

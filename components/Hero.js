@@ -12,7 +12,7 @@ export default function Hero() {
             </h1>
 
             <p className="hero__lead">
-              Osiaru Tech is a Nigerian software firm founded by Believe Robert Osiaru. We
+              Osiaru Tech is a Nigerian software firm founded by Believe Osiaru Robert. We
               design and develop custom applications, high-performing websites and secure
               intranet platforms for organisations that need technology to work — reliably,
               and on time.

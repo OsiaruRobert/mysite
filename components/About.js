@@ -63,7 +63,7 @@ export default function About() {
                 </svg>
                 <div>
                   <strong>Founder</strong>
-                  <span>Believe Robert Osiaru</span>
+                  <span>Believe Osiaru Robert</span>
                 </div>
               </li>
             </ul>
@@ -75,7 +75,7 @@ export default function About() {
 
             <p>
               Osiaru Tech is a business name duly registered with the Corporate Affairs
-              Commission of the Federal Republic of Nigeria, founded by Believe Robert Osiaru.
+              Commission of the Federal Republic of Nigeria, founded by Believe Osiaru Robert.
               We serve clients across Nigeria.
             </p>
             <p>

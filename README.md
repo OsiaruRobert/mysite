@@ -38,7 +38,7 @@ npm start
   canonical URL and keywords — all sourced from `lib/site-config.js`.
 - `components/JsonLd.js` emits Organization + Person (founder) + WebSite structured data
   (schema.org JSON-LD) so search engines can associate "Osiaru Tech" with its founder,
-  Believe Robert Osiaru.
+  Believe Osiaru Robert.
 - `app/sitemap.js` and `app/robots.js` generate `/sitemap.xml` and `/robots.txt`
   automatically.
 - Before going live, update `siteConfig.url` in `lib/site-config.js` if the domain
